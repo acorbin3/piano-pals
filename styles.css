@@ -178,7 +178,9 @@ main > section#get { border-top: 0; padding-top: 16px; }
 .xbody figure { margin: 0; }
 .xbody figcaption { color: var(--muted); font-size: 0.9rem; margin-top: 8px; }
 .xbody svg { max-width: 100%; height: auto; display: block; }
-.scroll { overflow-x: auto; }
+.scroll { overflow-x: auto; min-width: 0; }
+.prose > * { min-width: 0; }
+.fhero .noprint { margin-top: 20px; }
 .data { border-collapse: collapse; width: 100%; font-size: 0.96rem; }
 .data th, .data td { text-align: left; padding: 9px 12px; border-bottom: 1px solid var(--line); color: var(--soft); }
 .data th { color: var(--ink); font-weight: 700; }
@@ -189,7 +191,7 @@ main > section#get { border-top: 0; padding-top: 16px; }
 .tool .row { display: flex; flex-wrap: wrap; gap: 14px; align-items: end; }
 .tool output, .tool .out { display: block; font-size: 1.15rem; font-weight: 700; color: var(--ink); }
 button.btn { font: inherit; font-weight: 700; cursor: pointer; }
-.chips { display: flex; flex-wrap: wrap; gap: 8px; list-style: none; padding: 0 !important; }
+.chips, .prose ul.chips { display: flex; flex-wrap: wrap; gap: 8px; list-style: none; padding: 0; }
 .chips a { display: inline-block; padding: 6px 12px; border: 1.5px solid var(--strong); border-radius: 999px;
   text-decoration: none; color: var(--ink); font-size: 0.92rem; }
 .chips a:hover { border-color: var(--link); }
@@ -197,6 +199,8 @@ button.btn { font: inherit; font-weight: 700; cursor: pointer; }
 @media print {
   .top, .foot, .side, .crumbs, .noprint, #get, #faq { display: none !important; }
   body { background: #fff; color: #000; }
+  .fhero *, .prose, .prose * { color: #000 !important; }
+  .lede { font-size: 1rem; }
   .article { display: block; padding: 0; }
   .fhero { padding: 0 0 12px; }
 }
