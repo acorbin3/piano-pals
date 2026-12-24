@@ -1,0 +1,41 @@
+# Piano Pals
+
+> A piano practice app for kids that listens to a real piano.
+
+Piano Pals is a mobile app by Backflipped Studios LLC (https://backflippedstudios.com/). Available on: not released yet. Piano Pals is not released yet and its price has not been announced. Contact: hello@backflippedstudios.com
+
+## Features
+
+- [Piano Pals overview](https://acorbin3.github.io/piano-pals/): Piano Pals is a kids piano app that listens to a real piano and waits for each right note. Coming to iPhone and Android. Get notified at launch.
+- [A piano app that listens to your child play a real piano](https://acorbin3.github.io/piano-pals/piano-app-that-listens/): Piano Pals hears a real piano or keyboard through the phone's microphone and checks each note your child plays. Coming to iPhone and Android.
+- [A wait mode piano app that pauses until your child finds the note](https://acorbin3.github.io/piano-pals/wait-mode-piano-app/): In Piano Pals, each song pauses at every note until your child plays the right key, at a slow, normal or fast speed. Coming to iPhone and Android.
+- [First piano lessons for kids, from Middle C to three chords](https://acorbin3.github.io/piano-pals/first-piano-lessons-for-kids/): Short guided lessons in Piano Pals take a child from finding Middle C to a five-finger scale and the C, F and G chords. Coming to iPhone and Android.
+- [Piano note flashcards your child answers by playing the note](https://acorbin3.github.io/piano-pals/piano-note-flashcards/): Piano Pals shows a note on the treble staff and your child answers by playing it on a real piano or tapping the key. Coming to iPhone and Android.
+- [Import a MIDI or MusicXML file and practice it on the piano](https://acorbin3.github.io/piano-pals/import-midi-piano-practice/): Add your own songs to Piano Pals from MIDI or MusicXML files. The app turns the melody into a wait-mode song. Coming to iPhone and Android.
+- [A piano note identifier that names the note you just played](https://acorbin3.github.io/piano-pals/piano-note-identifier/): Magic Ears in Piano Pals listens through the microphone, names the piano note it hears and lights up the key. Coming to iPhone and Android.
+
+## Guides
+
+- [How to find Middle C on a piano or keyboard](https://acorbin3.github.io/piano-pals/guides/how-to-find-middle-c/): Find any C by the two black keys, then pick the right one on 88, 76, 61 and 49 key instruments.
+- [How to read treble clef notes](https://acorbin3.github.io/piano-pals/guides/how-to-read-treble-clef-notes/): The line notes, the space notes, where Middle C goes, and simple ways to practice note reading with a child.
+- [How many keys does a beginner keyboard need?](https://acorbin3.github.io/piano-pals/guides/how-many-keys-beginner-keyboard/): What 49, 61, 76 and 88 keys cover, what a beginner uses in the first year, and what matters besides the count.
+- [How long should a child practice piano each day?](https://acorbin3.github.io/piano-pals/guides/how-long-should-kids-practice-piano/): Commonly suggested practice times by age, what to fit into ten minutes, and signs that it is time to stop.
+- [What is wait mode in piano apps?](https://acorbin3.github.io/piano-pals/guides/what-is-wait-mode-piano/): What wait mode does, how it differs from playing in time, and what it does not check.
+- [How piano apps hear your piano, and what helps them hear well](https://acorbin3.github.io/piano-pals/guides/how-piano-apps-hear-your-piano/): How microphone listening works, why notes get misheard, and how to set up the phone, the room and the keyboard.
+- [Easy first piano songs for kids, with letter notes](https://acorbin3.github.io/piano-pals/guides/easy-first-piano-songs/): Six familiar tunes in order of difficulty, from three notes to six, with the letters to play.
+- [MIDI vs MusicXML: what the files are and where they come from](https://acorbin3.github.io/piano-pals/guides/midi-vs-musicxml-files/): What MIDI and MusicXML files hold, which to use for what, and how sheet music becomes a file.
+- [How to play the C major scale and the first three chords](https://acorbin3.github.io/piano-pals/guides/c-major-scale-and-first-chords/): The notes and fingering of the C major scale, plus the C, F and G chords and an easy way to change between them.
+- [How to help your child practice piano when you don't play](https://acorbin3.github.io/piano-pals/guides/help-child-practice-piano-non-musician/): What a non-playing parent can do: five basics to learn, questions to ask, and ways to check notes.
+
+## Common questions
+
+- When will Piano Pals be available? Piano Pals is coming to iPhone and Android. A release date has not been announced.
+- How much will Piano Pals cost? The price has not been announced yet.
+- Do we need a real piano to use it? No. Every song, lesson and flashcard set can be done on the on-screen keyboard. The app is made to be used at a real piano or keyboard, with the phone listening.
+- What kind of piano or keyboard does it work with? Any instrument the phone's microphone can hear, including acoustic pianos, digital pianos and small keyboards with speakers. A keyboard played through headphones cannot be heard.
+- What does the app use the microphone for? It listens to the piano to check which notes are played. Without microphone access the app still works through the on-screen keys.
+- Does my child need to be able to read? Songs can be followed by matching the colors and letters on the notes and keys. Lesson instructions are written on the screen and not read aloud, so a younger child will need someone to read them.
+
+## Optional
+
+- [Full text of every page](https://acorbin3.github.io/piano-pals/llms-full.txt)
