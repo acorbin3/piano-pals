@@ -6,120 +6,120 @@ Piano Pals is a mobile app by Backflipped Studios LLC (https://backflippedstudio
 
 ## Features
 
-- [Piano Pals overview](https://acorbin3.github.io/piano-pals/): Piano Pals is a kids piano app that listens to a real piano and waits for each right note. Coming to iPhone and Android. Get notified at launch.
-- [A piano app that listens to your child play a real piano](https://acorbin3.github.io/piano-pals/piano-app-that-listens/): Piano Pals hears a real piano or keyboard through the phone's microphone and checks each note your child plays. Coming to iPhone and Android.
-- [A wait mode piano app that pauses until your child finds the note](https://acorbin3.github.io/piano-pals/wait-mode-piano-app/): In Piano Pals, each song pauses at every note until your child plays the right key, at a slow, normal or fast speed. Coming to iPhone and Android.
-- [First piano lessons for kids, from Middle C to three chords](https://acorbin3.github.io/piano-pals/first-piano-lessons-for-kids/): Short guided lessons in Piano Pals take a child from finding Middle C to a five-finger scale and the C, F and G chords. Coming to iPhone and Android.
-- [Piano note flashcards your child answers by playing the note](https://acorbin3.github.io/piano-pals/piano-note-flashcards/): Piano Pals shows a note on the treble staff and your child answers by playing it on a real piano or tapping the key. Coming to iPhone and Android.
-- [Import a MIDI or MusicXML file and practice it on the piano](https://acorbin3.github.io/piano-pals/import-midi-piano-practice/): Add your own songs to Piano Pals from MIDI or MusicXML files. The app turns the melody into a wait-mode song. Coming to iPhone and Android.
-- [A piano note identifier that names the note you just played](https://acorbin3.github.io/piano-pals/piano-note-identifier/): Magic Ears in Piano Pals listens through the microphone, names the piano note it hears and lights up the key. Coming to iPhone and Android.
+- [Piano Pals overview](https://backflippedstudios.com/piano-pals/): Piano Pals is a kids piano app that listens to a real piano and waits for each right note. Coming to iPhone and Android. Get notified at launch.
+- [A piano app that listens to your child play a real piano](https://backflippedstudios.com/piano-pals/piano-app-that-listens/): Piano Pals hears a real piano or keyboard through the phone's microphone and checks each note your child plays. Coming to iPhone and Android.
+- [A wait mode piano app that pauses until your child finds the note](https://backflippedstudios.com/piano-pals/wait-mode-piano-app/): In Piano Pals, each song pauses at every note until your child plays the right key, at a slow, normal or fast speed. Coming to iPhone and Android.
+- [First piano lessons for kids, from Middle C to three chords](https://backflippedstudios.com/piano-pals/first-piano-lessons-for-kids/): Short guided lessons in Piano Pals take a child from finding Middle C to a five-finger scale and the C, F and G chords. Coming to iPhone and Android.
+- [Piano note flashcards your child answers by playing the note](https://backflippedstudios.com/piano-pals/piano-note-flashcards/): Piano Pals shows a note on the treble staff and your child answers by playing it on a real piano or tapping the key. Coming to iPhone and Android.
+- [Import a MIDI or MusicXML file and practice it on the piano](https://backflippedstudios.com/piano-pals/import-midi-piano-practice/): Add your own songs to Piano Pals from MIDI or MusicXML files. The app turns the melody into a wait-mode song. Coming to iPhone and Android.
+- [A piano note identifier that names the note you just played](https://backflippedstudios.com/piano-pals/piano-note-identifier/): Magic Ears in Piano Pals listens through the microphone, names the piano note it hears and lights up the key. Coming to iPhone and Android.
 
 ## Guides
 
-- [How to find Middle C on a piano or keyboard](https://acorbin3.github.io/piano-pals/guides/how-to-find-middle-c/): Find any C by the two black keys, then pick the right one on 88, 76, 61 and 49 key instruments.
-- [How to read treble clef notes](https://acorbin3.github.io/piano-pals/guides/how-to-read-treble-clef-notes/): The line notes, the space notes, where Middle C goes, and simple ways to practice note reading with a child.
-- [How many keys does a beginner keyboard need?](https://acorbin3.github.io/piano-pals/guides/how-many-keys-beginner-keyboard/): What 49, 61, 76 and 88 keys cover, what a beginner uses in the first year, and what matters besides the count.
-- [How long should a child practice piano each day?](https://acorbin3.github.io/piano-pals/guides/how-long-should-kids-practice-piano/): Commonly suggested practice times by age, what to fit into ten minutes, and signs that it is time to stop.
-- [What is wait mode in piano apps?](https://acorbin3.github.io/piano-pals/guides/what-is-wait-mode-piano/): What wait mode does, how it differs from playing in time, and what it does not check.
-- [How piano apps hear your piano, and what helps them hear well](https://acorbin3.github.io/piano-pals/guides/how-piano-apps-hear-your-piano/): How microphone listening works, why notes get misheard, and how to set up the phone, the room and the keyboard.
-- [Easy first piano songs for kids, with letter notes](https://acorbin3.github.io/piano-pals/guides/easy-first-piano-songs/): Six familiar tunes in order of difficulty, from three notes to six, with the letters to play.
-- [MIDI vs MusicXML: what the files are and where they come from](https://acorbin3.github.io/piano-pals/guides/midi-vs-musicxml-files/): What MIDI and MusicXML files hold, which to use for what, and how sheet music becomes a file.
-- [How to play the C major scale and the first three chords](https://acorbin3.github.io/piano-pals/guides/c-major-scale-and-first-chords/): The notes and fingering of the C major scale, plus the C, F and G chords and an easy way to change between them.
-- [How to help your child practice piano when you don't play](https://acorbin3.github.io/piano-pals/guides/help-child-practice-piano-non-musician/): What a non-playing parent can do: five basics to learn, questions to ask, and ways to check notes.
+- [How to find Middle C on a piano or keyboard](https://backflippedstudios.com/piano-pals/guides/how-to-find-middle-c/): Find any C by the two black keys, then pick the right one on 88, 76, 61 and 49 key instruments.
+- [How to read treble clef notes](https://backflippedstudios.com/piano-pals/guides/how-to-read-treble-clef-notes/): The line notes, the space notes, where Middle C goes, and simple ways to practice note reading with a child.
+- [How many keys does a beginner keyboard need?](https://backflippedstudios.com/piano-pals/guides/how-many-keys-beginner-keyboard/): What 49, 61, 76 and 88 keys cover, what a beginner uses in the first year, and what matters besides the count.
+- [How long should a child practice piano each day?](https://backflippedstudios.com/piano-pals/guides/how-long-should-kids-practice-piano/): Commonly suggested practice times by age, what to fit into ten minutes, and signs that it is time to stop.
+- [What is wait mode in piano apps?](https://backflippedstudios.com/piano-pals/guides/what-is-wait-mode-piano/): What wait mode does, how it differs from playing in time, and what it does not check.
+- [How piano apps hear your piano, and what helps them hear well](https://backflippedstudios.com/piano-pals/guides/how-piano-apps-hear-your-piano/): How microphone listening works, why notes get misheard, and how to set up the phone, the room and the keyboard.
+- [Easy first piano songs for kids, with letter notes](https://backflippedstudios.com/piano-pals/guides/easy-first-piano-songs/): Six familiar tunes in order of difficulty, from three notes to six, with the letters to play.
+- [MIDI vs MusicXML: what the files are and where they come from](https://backflippedstudios.com/piano-pals/guides/midi-vs-musicxml-files/): What MIDI and MusicXML files hold, which to use for what, and how sheet music becomes a file.
+- [How to play the C major scale and the first three chords](https://backflippedstudios.com/piano-pals/guides/c-major-scale-and-first-chords/): The notes and fingering of the C major scale, plus the C, F and G chords and an easy way to change between them.
+- [How to help your child practice piano when you don't play](https://backflippedstudios.com/piano-pals/guides/help-child-practice-piano-non-musician/): What a non-playing parent can do: five basics to learn, questions to ask, and ways to check notes.
 
 ## Piano chords
 
-- [Piano chords: chord finder and chart](https://acorbin3.github.io/piano-pals/piano-chords/): See and hear any major, minor or dominant 7th chord on a keyboard, with a chart of all 36.
-- [The C major chord on piano](https://acorbin3.github.io/piano-pals/piano-chords/c-major/): C, E, G. Keyboard diagram, sound, formula, three positions and fingering.
-- [The D flat major chord on piano](https://acorbin3.github.io/piano-pals/piano-chords/d-flat-major/): D flat, F, A flat. Keyboard diagram, sound, formula, three positions and fingering.
-- [The D major chord on piano](https://acorbin3.github.io/piano-pals/piano-chords/d-major/): D, F sharp, A. Keyboard diagram, sound, formula, three positions and fingering.
-- [The E flat major chord on piano](https://acorbin3.github.io/piano-pals/piano-chords/e-flat-major/): E flat, G, B flat. Keyboard diagram, sound, formula, three positions and fingering.
-- [The E major chord on piano](https://acorbin3.github.io/piano-pals/piano-chords/e-major/): E, G sharp, B. Keyboard diagram, sound, formula, three positions and fingering.
-- [The F major chord on piano](https://acorbin3.github.io/piano-pals/piano-chords/f-major/): F, A, C. Keyboard diagram, sound, formula, three positions and fingering.
-- [The F sharp major chord on piano](https://acorbin3.github.io/piano-pals/piano-chords/f-sharp-major/): F sharp, A sharp, C sharp. Keyboard diagram, sound, formula, three positions and fingering.
-- [The G major chord on piano](https://acorbin3.github.io/piano-pals/piano-chords/g-major/): G, B, D. Keyboard diagram, sound, formula, three positions and fingering.
-- [The A flat major chord on piano](https://acorbin3.github.io/piano-pals/piano-chords/a-flat-major/): A flat, C, E flat. Keyboard diagram, sound, formula, three positions and fingering.
-- [The A major chord on piano](https://acorbin3.github.io/piano-pals/piano-chords/a-major/): A, C sharp, E. Keyboard diagram, sound, formula, three positions and fingering.
-- [The B flat major chord on piano](https://acorbin3.github.io/piano-pals/piano-chords/b-flat-major/): B flat, D, F. Keyboard diagram, sound, formula, three positions and fingering.
-- [The B major chord on piano](https://acorbin3.github.io/piano-pals/piano-chords/b-major/): B, D sharp, F sharp. Keyboard diagram, sound, formula, three positions and fingering.
-- [The C minor chord on piano (Cm)](https://acorbin3.github.io/piano-pals/piano-chords/c-minor/): C, E flat, G. Keyboard diagram, sound, formula, three positions and fingering.
-- [The C sharp minor chord on piano (C#m)](https://acorbin3.github.io/piano-pals/piano-chords/c-sharp-minor/): C sharp, E, G sharp. Keyboard diagram, sound, formula, three positions and fingering.
-- [The D minor chord on piano (Dm)](https://acorbin3.github.io/piano-pals/piano-chords/d-minor/): D, F, A. Keyboard diagram, sound, formula, three positions and fingering.
-- [The E flat minor chord on piano (Ebm)](https://acorbin3.github.io/piano-pals/piano-chords/e-flat-minor/): E flat, G flat, B flat. Keyboard diagram, sound, formula, three positions and fingering.
-- [The E minor chord on piano (Em)](https://acorbin3.github.io/piano-pals/piano-chords/e-minor/): E, G, B. Keyboard diagram, sound, formula, three positions and fingering.
-- [The F minor chord on piano (Fm)](https://acorbin3.github.io/piano-pals/piano-chords/f-minor/): F, A flat, C. Keyboard diagram, sound, formula, three positions and fingering.
-- [The F sharp minor chord on piano (F#m)](https://acorbin3.github.io/piano-pals/piano-chords/f-sharp-minor/): F sharp, A, C sharp. Keyboard diagram, sound, formula, three positions and fingering.
-- [The G minor chord on piano (Gm)](https://acorbin3.github.io/piano-pals/piano-chords/g-minor/): G, B flat, D. Keyboard diagram, sound, formula, three positions and fingering.
-- [The G sharp minor chord on piano (G#m)](https://acorbin3.github.io/piano-pals/piano-chords/g-sharp-minor/): G sharp, B, D sharp. Keyboard diagram, sound, formula, three positions and fingering.
-- [The A minor chord on piano (Am)](https://acorbin3.github.io/piano-pals/piano-chords/a-minor/): A, C, E. Keyboard diagram, sound, formula, three positions and fingering.
-- [The B flat minor chord on piano (Bbm)](https://acorbin3.github.io/piano-pals/piano-chords/b-flat-minor/): B flat, D flat, F. Keyboard diagram, sound, formula, three positions and fingering.
-- [The B minor chord on piano (Bm)](https://acorbin3.github.io/piano-pals/piano-chords/b-minor/): B, D, F sharp. Keyboard diagram, sound, formula, three positions and fingering.
-- [The C7 chord on piano](https://acorbin3.github.io/piano-pals/piano-chords/c7/): C, E, G, B flat. Keyboard diagram, sound, formula, four positions and fingering.
-- [The D flat 7 chord on piano](https://acorbin3.github.io/piano-pals/piano-chords/d-flat-7/): D flat, F, A flat, C flat. Keyboard diagram, sound, formula, four positions and fingering.
-- [The D7 chord on piano](https://acorbin3.github.io/piano-pals/piano-chords/d7/): D, F sharp, A, C. Keyboard diagram, sound, formula, four positions and fingering.
-- [The E flat 7 chord on piano](https://acorbin3.github.io/piano-pals/piano-chords/e-flat-7/): E flat, G, B flat, D flat. Keyboard diagram, sound, formula, four positions and fingering.
-- [The E7 chord on piano](https://acorbin3.github.io/piano-pals/piano-chords/e7/): E, G sharp, B, D. Keyboard diagram, sound, formula, four positions and fingering.
-- [The F7 chord on piano](https://acorbin3.github.io/piano-pals/piano-chords/f7/): F, A, C, E flat. Keyboard diagram, sound, formula, four positions and fingering.
-- [The F sharp 7 chord on piano](https://acorbin3.github.io/piano-pals/piano-chords/f-sharp-7/): F sharp, A sharp, C sharp, E. Keyboard diagram, sound, formula, four positions and fingering.
-- [The G7 chord on piano](https://acorbin3.github.io/piano-pals/piano-chords/g7/): G, B, D, F. Keyboard diagram, sound, formula, four positions and fingering.
-- [The A flat 7 chord on piano](https://acorbin3.github.io/piano-pals/piano-chords/a-flat-7/): A flat, C, E flat, G flat. Keyboard diagram, sound, formula, four positions and fingering.
-- [The A7 chord on piano](https://acorbin3.github.io/piano-pals/piano-chords/a7/): A, C sharp, E, G. Keyboard diagram, sound, formula, four positions and fingering.
-- [The B flat 7 chord on piano](https://acorbin3.github.io/piano-pals/piano-chords/b-flat-7/): B flat, D, F, A flat. Keyboard diagram, sound, formula, four positions and fingering.
-- [The B7 chord on piano](https://acorbin3.github.io/piano-pals/piano-chords/b7/): B, D sharp, F sharp, A. Keyboard diagram, sound, formula, four positions and fingering.
+- [Piano chords: chord finder and chart](https://backflippedstudios.com/piano-pals/piano-chords/): See and hear any major, minor or dominant 7th chord on a keyboard, with a chart of all 36.
+- [The C major chord on piano](https://backflippedstudios.com/piano-pals/piano-chords/c-major/): C, E, G. Keyboard diagram, sound, formula, three positions and fingering.
+- [The D flat major chord on piano](https://backflippedstudios.com/piano-pals/piano-chords/d-flat-major/): D flat, F, A flat. Keyboard diagram, sound, formula, three positions and fingering.
+- [The D major chord on piano](https://backflippedstudios.com/piano-pals/piano-chords/d-major/): D, F sharp, A. Keyboard diagram, sound, formula, three positions and fingering.
+- [The E flat major chord on piano](https://backflippedstudios.com/piano-pals/piano-chords/e-flat-major/): E flat, G, B flat. Keyboard diagram, sound, formula, three positions and fingering.
+- [The E major chord on piano](https://backflippedstudios.com/piano-pals/piano-chords/e-major/): E, G sharp, B. Keyboard diagram, sound, formula, three positions and fingering.
+- [The F major chord on piano](https://backflippedstudios.com/piano-pals/piano-chords/f-major/): F, A, C. Keyboard diagram, sound, formula, three positions and fingering.
+- [The F sharp major chord on piano](https://backflippedstudios.com/piano-pals/piano-chords/f-sharp-major/): F sharp, A sharp, C sharp. Keyboard diagram, sound, formula, three positions and fingering.
+- [The G major chord on piano](https://backflippedstudios.com/piano-pals/piano-chords/g-major/): G, B, D. Keyboard diagram, sound, formula, three positions and fingering.
+- [The A flat major chord on piano](https://backflippedstudios.com/piano-pals/piano-chords/a-flat-major/): A flat, C, E flat. Keyboard diagram, sound, formula, three positions and fingering.
+- [The A major chord on piano](https://backflippedstudios.com/piano-pals/piano-chords/a-major/): A, C sharp, E. Keyboard diagram, sound, formula, three positions and fingering.
+- [The B flat major chord on piano](https://backflippedstudios.com/piano-pals/piano-chords/b-flat-major/): B flat, D, F. Keyboard diagram, sound, formula, three positions and fingering.
+- [The B major chord on piano](https://backflippedstudios.com/piano-pals/piano-chords/b-major/): B, D sharp, F sharp. Keyboard diagram, sound, formula, three positions and fingering.
+- [The C minor chord on piano (Cm)](https://backflippedstudios.com/piano-pals/piano-chords/c-minor/): C, E flat, G. Keyboard diagram, sound, formula, three positions and fingering.
+- [The C sharp minor chord on piano (C#m)](https://backflippedstudios.com/piano-pals/piano-chords/c-sharp-minor/): C sharp, E, G sharp. Keyboard diagram, sound, formula, three positions and fingering.
+- [The D minor chord on piano (Dm)](https://backflippedstudios.com/piano-pals/piano-chords/d-minor/): D, F, A. Keyboard diagram, sound, formula, three positions and fingering.
+- [The E flat minor chord on piano (Ebm)](https://backflippedstudios.com/piano-pals/piano-chords/e-flat-minor/): E flat, G flat, B flat. Keyboard diagram, sound, formula, three positions and fingering.
+- [The E minor chord on piano (Em)](https://backflippedstudios.com/piano-pals/piano-chords/e-minor/): E, G, B. Keyboard diagram, sound, formula, three positions and fingering.
+- [The F minor chord on piano (Fm)](https://backflippedstudios.com/piano-pals/piano-chords/f-minor/): F, A flat, C. Keyboard diagram, sound, formula, three positions and fingering.
+- [The F sharp minor chord on piano (F#m)](https://backflippedstudios.com/piano-pals/piano-chords/f-sharp-minor/): F sharp, A, C sharp. Keyboard diagram, sound, formula, three positions and fingering.
+- [The G minor chord on piano (Gm)](https://backflippedstudios.com/piano-pals/piano-chords/g-minor/): G, B flat, D. Keyboard diagram, sound, formula, three positions and fingering.
+- [The G sharp minor chord on piano (G#m)](https://backflippedstudios.com/piano-pals/piano-chords/g-sharp-minor/): G sharp, B, D sharp. Keyboard diagram, sound, formula, three positions and fingering.
+- [The A minor chord on piano (Am)](https://backflippedstudios.com/piano-pals/piano-chords/a-minor/): A, C, E. Keyboard diagram, sound, formula, three positions and fingering.
+- [The B flat minor chord on piano (Bbm)](https://backflippedstudios.com/piano-pals/piano-chords/b-flat-minor/): B flat, D flat, F. Keyboard diagram, sound, formula, three positions and fingering.
+- [The B minor chord on piano (Bm)](https://backflippedstudios.com/piano-pals/piano-chords/b-minor/): B, D, F sharp. Keyboard diagram, sound, formula, three positions and fingering.
+- [The C7 chord on piano](https://backflippedstudios.com/piano-pals/piano-chords/c7/): C, E, G, B flat. Keyboard diagram, sound, formula, four positions and fingering.
+- [The D flat 7 chord on piano](https://backflippedstudios.com/piano-pals/piano-chords/d-flat-7/): D flat, F, A flat, C flat. Keyboard diagram, sound, formula, four positions and fingering.
+- [The D7 chord on piano](https://backflippedstudios.com/piano-pals/piano-chords/d7/): D, F sharp, A, C. Keyboard diagram, sound, formula, four positions and fingering.
+- [The E flat 7 chord on piano](https://backflippedstudios.com/piano-pals/piano-chords/e-flat-7/): E flat, G, B flat, D flat. Keyboard diagram, sound, formula, four positions and fingering.
+- [The E7 chord on piano](https://backflippedstudios.com/piano-pals/piano-chords/e7/): E, G sharp, B, D. Keyboard diagram, sound, formula, four positions and fingering.
+- [The F7 chord on piano](https://backflippedstudios.com/piano-pals/piano-chords/f7/): F, A, C, E flat. Keyboard diagram, sound, formula, four positions and fingering.
+- [The F sharp 7 chord on piano](https://backflippedstudios.com/piano-pals/piano-chords/f-sharp-7/): F sharp, A sharp, C sharp, E. Keyboard diagram, sound, formula, four positions and fingering.
+- [The G7 chord on piano](https://backflippedstudios.com/piano-pals/piano-chords/g7/): G, B, D, F. Keyboard diagram, sound, formula, four positions and fingering.
+- [The A flat 7 chord on piano](https://backflippedstudios.com/piano-pals/piano-chords/a-flat-7/): A flat, C, E flat, G flat. Keyboard diagram, sound, formula, four positions and fingering.
+- [The A7 chord on piano](https://backflippedstudios.com/piano-pals/piano-chords/a7/): A, C sharp, E, G. Keyboard diagram, sound, formula, four positions and fingering.
+- [The B flat 7 chord on piano](https://backflippedstudios.com/piano-pals/piano-chords/b-flat-7/): B flat, D, F, A flat. Keyboard diagram, sound, formula, four positions and fingering.
+- [The B7 chord on piano](https://backflippedstudios.com/piano-pals/piano-chords/b7/): B, D sharp, F sharp, A. Keyboard diagram, sound, formula, four positions and fingering.
 
 ## Piano scales
 
-- [Piano scales: all 12 major and 12 minor scales](https://acorbin3.github.io/piano-pals/piano-scales/): See and hear all 24 major and natural minor scales, with a key signature chart.
-- [The C major scale on piano](https://acorbin3.github.io/piano-pals/piano-scales/c-major/): C D E F G A B C. No sharps or flats, with a diagram, sound and the chords in the key.
-- [The D flat major scale on piano](https://acorbin3.github.io/piano-pals/piano-scales/d-flat-major/): D♭ E♭ F G♭ A♭ B♭ C D♭. Five flats, with a diagram, sound and the chords in the key.
-- [The D major scale on piano](https://acorbin3.github.io/piano-pals/piano-scales/d-major/): D E F♯ G A B C♯ D. Two sharps, with a diagram, sound and the chords in the key.
-- [The E flat major scale on piano](https://acorbin3.github.io/piano-pals/piano-scales/e-flat-major/): E♭ F G A♭ B♭ C D E♭. Three flats, with a diagram, sound and the chords in the key.
-- [The E major scale on piano](https://acorbin3.github.io/piano-pals/piano-scales/e-major/): E F♯ G♯ A B C♯ D♯ E. Four sharps, with a diagram, sound and the chords in the key.
-- [The F major scale on piano](https://acorbin3.github.io/piano-pals/piano-scales/f-major/): F G A B♭ C D E F. One flat, with a diagram, sound and the chords in the key.
-- [The F sharp major scale on piano](https://acorbin3.github.io/piano-pals/piano-scales/f-sharp-major/): F♯ G♯ A♯ B C♯ D♯ E♯ F♯. Six sharps, with a diagram, sound and the chords in the key.
-- [The G major scale on piano](https://acorbin3.github.io/piano-pals/piano-scales/g-major/): G A B C D E F♯ G. One sharp, with a diagram, sound and the chords in the key.
-- [The A flat major scale on piano](https://acorbin3.github.io/piano-pals/piano-scales/a-flat-major/): A♭ B♭ C D♭ E♭ F G A♭. Four flats, with a diagram, sound and the chords in the key.
-- [The A major scale on piano](https://acorbin3.github.io/piano-pals/piano-scales/a-major/): A B C♯ D E F♯ G♯ A. Three sharps, with a diagram, sound and the chords in the key.
-- [The B flat major scale on piano](https://acorbin3.github.io/piano-pals/piano-scales/b-flat-major/): B♭ C D E♭ F G A B♭. Two flats, with a diagram, sound and the chords in the key.
-- [The B major scale on piano](https://acorbin3.github.io/piano-pals/piano-scales/b-major/): B C♯ D♯ E F♯ G♯ A♯ B. Five sharps, with a diagram, sound and the chords in the key.
-- [The C minor scale on piano](https://acorbin3.github.io/piano-pals/piano-scales/c-minor/): C D E♭ F G A♭ B♭ C. Three flats, with a diagram, sound and the chords in the key.
-- [The C sharp minor scale on piano](https://acorbin3.github.io/piano-pals/piano-scales/c-sharp-minor/): C♯ D♯ E F♯ G♯ A B C♯. Four sharps, with a diagram, sound and the chords in the key.
-- [The D minor scale on piano](https://acorbin3.github.io/piano-pals/piano-scales/d-minor/): D E F G A B♭ C D. One flat, with a diagram, sound and the chords in the key.
-- [The E flat minor scale on piano](https://acorbin3.github.io/piano-pals/piano-scales/e-flat-minor/): E♭ F G♭ A♭ B♭ C♭ D♭ E♭. Six flats, with a diagram, sound and the chords in the key.
-- [The E minor scale on piano](https://acorbin3.github.io/piano-pals/piano-scales/e-minor/): E F♯ G A B C D E. One sharp, with a diagram, sound and the chords in the key.
-- [The F minor scale on piano](https://acorbin3.github.io/piano-pals/piano-scales/f-minor/): F G A♭ B♭ C D♭ E♭ F. Four flats, with a diagram, sound and the chords in the key.
-- [The F sharp minor scale on piano](https://acorbin3.github.io/piano-pals/piano-scales/f-sharp-minor/): F♯ G♯ A B C♯ D E F♯. Three sharps, with a diagram, sound and the chords in the key.
-- [The G minor scale on piano](https://acorbin3.github.io/piano-pals/piano-scales/g-minor/): G A B♭ C D E♭ F G. Two flats, with a diagram, sound and the chords in the key.
-- [The G sharp minor scale on piano](https://acorbin3.github.io/piano-pals/piano-scales/g-sharp-minor/): G♯ A♯ B C♯ D♯ E F♯ G♯. Five sharps, with a diagram, sound and the chords in the key.
-- [The A minor scale on piano](https://acorbin3.github.io/piano-pals/piano-scales/a-minor/): A B C D E F G A. No sharps or flats, with a diagram, sound and the chords in the key.
-- [The B flat minor scale on piano](https://acorbin3.github.io/piano-pals/piano-scales/b-flat-minor/): B♭ C D♭ E♭ F G♭ A♭ B♭. Five flats, with a diagram, sound and the chords in the key.
-- [The B minor scale on piano](https://acorbin3.github.io/piano-pals/piano-scales/b-minor/): B C♯ D E F♯ G A B. Two sharps, with a diagram, sound and the chords in the key.
+- [Piano scales: all 12 major and 12 minor scales](https://backflippedstudios.com/piano-pals/piano-scales/): See and hear all 24 major and natural minor scales, with a key signature chart.
+- [The C major scale on piano](https://backflippedstudios.com/piano-pals/piano-scales/c-major/): C D E F G A B C. No sharps or flats, with a diagram, sound and the chords in the key.
+- [The D flat major scale on piano](https://backflippedstudios.com/piano-pals/piano-scales/d-flat-major/): D♭ E♭ F G♭ A♭ B♭ C D♭. Five flats, with a diagram, sound and the chords in the key.
+- [The D major scale on piano](https://backflippedstudios.com/piano-pals/piano-scales/d-major/): D E F♯ G A B C♯ D. Two sharps, with a diagram, sound and the chords in the key.
+- [The E flat major scale on piano](https://backflippedstudios.com/piano-pals/piano-scales/e-flat-major/): E♭ F G A♭ B♭ C D E♭. Three flats, with a diagram, sound and the chords in the key.
+- [The E major scale on piano](https://backflippedstudios.com/piano-pals/piano-scales/e-major/): E F♯ G♯ A B C♯ D♯ E. Four sharps, with a diagram, sound and the chords in the key.
+- [The F major scale on piano](https://backflippedstudios.com/piano-pals/piano-scales/f-major/): F G A B♭ C D E F. One flat, with a diagram, sound and the chords in the key.
+- [The F sharp major scale on piano](https://backflippedstudios.com/piano-pals/piano-scales/f-sharp-major/): F♯ G♯ A♯ B C♯ D♯ E♯ F♯. Six sharps, with a diagram, sound and the chords in the key.
+- [The G major scale on piano](https://backflippedstudios.com/piano-pals/piano-scales/g-major/): G A B C D E F♯ G. One sharp, with a diagram, sound and the chords in the key.
+- [The A flat major scale on piano](https://backflippedstudios.com/piano-pals/piano-scales/a-flat-major/): A♭ B♭ C D♭ E♭ F G A♭. Four flats, with a diagram, sound and the chords in the key.
+- [The A major scale on piano](https://backflippedstudios.com/piano-pals/piano-scales/a-major/): A B C♯ D E F♯ G♯ A. Three sharps, with a diagram, sound and the chords in the key.
+- [The B flat major scale on piano](https://backflippedstudios.com/piano-pals/piano-scales/b-flat-major/): B♭ C D E♭ F G A B♭. Two flats, with a diagram, sound and the chords in the key.
+- [The B major scale on piano](https://backflippedstudios.com/piano-pals/piano-scales/b-major/): B C♯ D♯ E F♯ G♯ A♯ B. Five sharps, with a diagram, sound and the chords in the key.
+- [The C minor scale on piano](https://backflippedstudios.com/piano-pals/piano-scales/c-minor/): C D E♭ F G A♭ B♭ C. Three flats, with a diagram, sound and the chords in the key.
+- [The C sharp minor scale on piano](https://backflippedstudios.com/piano-pals/piano-scales/c-sharp-minor/): C♯ D♯ E F♯ G♯ A B C♯. Four sharps, with a diagram, sound and the chords in the key.
+- [The D minor scale on piano](https://backflippedstudios.com/piano-pals/piano-scales/d-minor/): D E F G A B♭ C D. One flat, with a diagram, sound and the chords in the key.
+- [The E flat minor scale on piano](https://backflippedstudios.com/piano-pals/piano-scales/e-flat-minor/): E♭ F G♭ A♭ B♭ C♭ D♭ E♭. Six flats, with a diagram, sound and the chords in the key.
+- [The E minor scale on piano](https://backflippedstudios.com/piano-pals/piano-scales/e-minor/): E F♯ G A B C D E. One sharp, with a diagram, sound and the chords in the key.
+- [The F minor scale on piano](https://backflippedstudios.com/piano-pals/piano-scales/f-minor/): F G A♭ B♭ C D♭ E♭ F. Four flats, with a diagram, sound and the chords in the key.
+- [The F sharp minor scale on piano](https://backflippedstudios.com/piano-pals/piano-scales/f-sharp-minor/): F♯ G♯ A B C♯ D E F♯. Three sharps, with a diagram, sound and the chords in the key.
+- [The G minor scale on piano](https://backflippedstudios.com/piano-pals/piano-scales/g-minor/): G A B♭ C D E♭ F G. Two flats, with a diagram, sound and the chords in the key.
+- [The G sharp minor scale on piano](https://backflippedstudios.com/piano-pals/piano-scales/g-sharp-minor/): G♯ A♯ B C♯ D♯ E F♯ G♯. Five sharps, with a diagram, sound and the chords in the key.
+- [The A minor scale on piano](https://backflippedstudios.com/piano-pals/piano-scales/a-minor/): A B C D E F G A. No sharps or flats, with a diagram, sound and the chords in the key.
+- [The B flat minor scale on piano](https://backflippedstudios.com/piano-pals/piano-scales/b-flat-minor/): B♭ C D♭ E♭ F G♭ A♭ B♭. Five flats, with a diagram, sound and the chords in the key.
+- [The B minor scale on piano](https://backflippedstudios.com/piano-pals/piano-scales/b-minor/): B C♯ D E F♯ G A B. Two sharps, with a diagram, sound and the chords in the key.
 
 ## Piano notes
 
-- [Piano notes: where every note is on the keyboard](https://acorbin3.github.io/piano-pals/piano-notes/): A labeled notes chart, a finder page for each of the 12 notes, and printable keyboard layouts.
-- [Where is C on the piano?](https://acorbin3.github.io/piano-pals/piano-notes/where-is-c/): C is the white key just to the left of each group of two black keys.
-- [Where is C sharp (D flat) on the piano?](https://acorbin3.github.io/piano-pals/piano-notes/where-is-c-sharp-d-flat/): C sharp (D flat) is the left black key in each group of two black keys.
-- [Where is D on the piano?](https://acorbin3.github.io/piano-pals/piano-notes/where-is-d/): D is the white key between the two black keys in each group of two.
-- [Where is D sharp (E flat) on the piano?](https://acorbin3.github.io/piano-pals/piano-notes/where-is-d-sharp-e-flat/): D sharp (E flat) is the right black key in each group of two black keys.
-- [Where is E on the piano?](https://acorbin3.github.io/piano-pals/piano-notes/where-is-e/): E is the white key just to the right of each group of two black keys.
-- [Where is F on the piano?](https://acorbin3.github.io/piano-pals/piano-notes/where-is-f/): F is the white key just to the left of each group of three black keys.
-- [Where is F sharp (G flat) on the piano?](https://acorbin3.github.io/piano-pals/piano-notes/where-is-f-sharp-g-flat/): F sharp (G flat) is the left black key in each group of three black keys.
-- [Where is G on the piano?](https://acorbin3.github.io/piano-pals/piano-notes/where-is-g/): G is the white key between the first and second black keys in each group of three, counting from the left.
-- [Where is G sharp (A flat) on the piano?](https://acorbin3.github.io/piano-pals/piano-notes/where-is-g-sharp-a-flat/): G sharp (A flat) is the middle black key in each group of three black keys.
-- [Where is A on the piano?](https://acorbin3.github.io/piano-pals/piano-notes/where-is-a/): A is the white key between the second and third black keys in each group of three, counting from the left.
-- [Where is A sharp (B flat) on the piano?](https://acorbin3.github.io/piano-pals/piano-notes/where-is-a-sharp-b-flat/): A sharp (B flat) is the right black key in each group of three black keys.
-- [Where is B on the piano?](https://acorbin3.github.io/piano-pals/piano-notes/where-is-b/): B is the white key just to the right of each group of three black keys.
-- [88-key piano layout with every note labeled](https://acorbin3.github.io/piano-pals/piano-notes/88-key-piano-layout/): A0 to C8, 52 white and 36 black keys. Printable chart with every key named.
-- [76-key keyboard layout with every note labeled](https://acorbin3.github.io/piano-pals/piano-notes/76-key-keyboard-layout/): E1 to G7, 45 white and 31 black keys. Printable chart with every key named.
-- [61-key keyboard layout with every note labeled](https://acorbin3.github.io/piano-pals/piano-notes/61-key-keyboard-layout/): C2 to C7, 36 white and 25 black keys. Printable chart with every key named.
-- [49-key keyboard layout with every note labeled](https://acorbin3.github.io/piano-pals/piano-notes/49-key-keyboard-layout/): C2 to C6, 29 white and 20 black keys. Printable chart with every key named.
-- [37-key keyboard layout with every note labeled](https://acorbin3.github.io/piano-pals/piano-notes/37-key-keyboard-layout/): 22 white and 15 black keys. Printable chart with every key named.
-- [25-key keyboard layout with every note labeled](https://acorbin3.github.io/piano-pals/piano-notes/25-key-keyboard-layout/): 15 white and 10 black keys. Printable chart with every key named.
+- [Piano notes: where every note is on the keyboard](https://backflippedstudios.com/piano-pals/piano-notes/): A labeled notes chart, a finder page for each of the 12 notes, and printable keyboard layouts.
+- [Where is C on the piano?](https://backflippedstudios.com/piano-pals/piano-notes/where-is-c/): C is the white key just to the left of each group of two black keys.
+- [Where is C sharp (D flat) on the piano?](https://backflippedstudios.com/piano-pals/piano-notes/where-is-c-sharp-d-flat/): C sharp (D flat) is the left black key in each group of two black keys.
+- [Where is D on the piano?](https://backflippedstudios.com/piano-pals/piano-notes/where-is-d/): D is the white key between the two black keys in each group of two.
+- [Where is D sharp (E flat) on the piano?](https://backflippedstudios.com/piano-pals/piano-notes/where-is-d-sharp-e-flat/): D sharp (E flat) is the right black key in each group of two black keys.
+- [Where is E on the piano?](https://backflippedstudios.com/piano-pals/piano-notes/where-is-e/): E is the white key just to the right of each group of two black keys.
+- [Where is F on the piano?](https://backflippedstudios.com/piano-pals/piano-notes/where-is-f/): F is the white key just to the left of each group of three black keys.
+- [Where is F sharp (G flat) on the piano?](https://backflippedstudios.com/piano-pals/piano-notes/where-is-f-sharp-g-flat/): F sharp (G flat) is the left black key in each group of three black keys.
+- [Where is G on the piano?](https://backflippedstudios.com/piano-pals/piano-notes/where-is-g/): G is the white key between the first and second black keys in each group of three, counting from the left.
+- [Where is G sharp (A flat) on the piano?](https://backflippedstudios.com/piano-pals/piano-notes/where-is-g-sharp-a-flat/): G sharp (A flat) is the middle black key in each group of three black keys.
+- [Where is A on the piano?](https://backflippedstudios.com/piano-pals/piano-notes/where-is-a/): A is the white key between the second and third black keys in each group of three, counting from the left.
+- [Where is A sharp (B flat) on the piano?](https://backflippedstudios.com/piano-pals/piano-notes/where-is-a-sharp-b-flat/): A sharp (B flat) is the right black key in each group of three black keys.
+- [Where is B on the piano?](https://backflippedstudios.com/piano-pals/piano-notes/where-is-b/): B is the white key just to the right of each group of three black keys.
+- [88-key piano layout with every note labeled](https://backflippedstudios.com/piano-pals/piano-notes/88-key-piano-layout/): A0 to C8, 52 white and 36 black keys. Printable chart with every key named.
+- [76-key keyboard layout with every note labeled](https://backflippedstudios.com/piano-pals/piano-notes/76-key-keyboard-layout/): E1 to G7, 45 white and 31 black keys. Printable chart with every key named.
+- [61-key keyboard layout with every note labeled](https://backflippedstudios.com/piano-pals/piano-notes/61-key-keyboard-layout/): C2 to C7, 36 white and 25 black keys. Printable chart with every key named.
+- [49-key keyboard layout with every note labeled](https://backflippedstudios.com/piano-pals/piano-notes/49-key-keyboard-layout/): C2 to C6, 29 white and 20 black keys. Printable chart with every key named.
+- [37-key keyboard layout with every note labeled](https://backflippedstudios.com/piano-pals/piano-notes/37-key-keyboard-layout/): 22 white and 15 black keys. Printable chart with every key named.
+- [25-key keyboard layout with every note labeled](https://backflippedstudios.com/piano-pals/piano-notes/25-key-keyboard-layout/): 15 white and 10 black keys. Printable chart with every key named.
 
 ## Virtual piano
 
-- [Virtual piano: play piano online](https://acorbin3.github.io/piano-pals/virtual-piano/): A free on-screen piano with note names. Play by tap, mouse or computer keyboard.
+- [Virtual piano: play piano online](https://backflippedstudios.com/piano-pals/virtual-piano/): A free on-screen piano with note names. Play by tap, mouse or computer keyboard.
 
 ## Common questions
 
@@ -134,7 +134,7 @@ Piano Pals is a mobile app by Backflipped Studios LLC (https://backflippedstudio
 
 # A piano app that listens to your child play a real piano
 
-URL: https://acorbin3.github.io/piano-pals/piano-app-that-listens/
+URL: https://backflippedstudios.com/piano-pals/piano-app-that-listens/
 
 Piano Pals is a kids piano app that listens through the phone's microphone while your child plays a real piano or keyboard. It works out which note was played and uses that to move songs, lessons and flashcards forward. There is no cable to connect. Piano Pals is coming to iPhone and Android and is not out yet.
 
@@ -169,7 +169,7 @@ After the app plays one of its own tones, it ignores the microphone for a moment
 
 # A wait mode piano app that pauses until your child finds the note
 
-URL: https://acorbin3.github.io/piano-pals/wait-mode-piano-app/
+URL: https://backflippedstudios.com/piano-pals/wait-mode-piano-app/
 
 In Piano Pals, every song runs in wait mode. Colored notes move toward a play line, and the song stops at each one until your child plays that key on a real piano or on the screen. Nothing scrolls past while they are still looking for it. Piano Pals is coming to iPhone and Android.
 
@@ -215,7 +215,7 @@ The built-in songs are well-known tunes that run from easy to harder, from Hot C
 
 # First piano lessons for kids, from Middle C to three chords
 
-URL: https://acorbin3.github.io/piano-pals/first-piano-lessons-for-kids/
+URL: https://backflippedstudios.com/piano-pals/first-piano-lessons-for-kids/
 
 Piano Pals has short guided lessons for a child who is sitting at a piano for the first time. They cover finding Middle C next to the two black keys, a five-finger scale, the C major scale and the C, F and G chords. Each step waits for your child to play it. Piano Pals is coming to iPhone and Android.
 
@@ -260,7 +260,7 @@ After the lessons, Hot Cross Buns and Mary Had a Little Lamb stay inside the fiv
 
 # Piano note flashcards your child answers by playing the note
 
-URL: https://acorbin3.github.io/piano-pals/piano-note-flashcards/
+URL: https://backflippedstudios.com/piano-pals/piano-note-flashcards/
 
 Piano Pals includes note reading flashcards for kids. A note appears on the treble staff, and your child answers by playing it on a real piano or tapping the matching key on the screen. A five-page picture guide explains lines and spaces first. Piano Pals is coming to iPhone and Android and is not out yet.
 
@@ -306,7 +306,7 @@ A set finished with no wrong answers earns three stars. One or two wrong answers
 
 # Import a MIDI or MusicXML file and practice it on the piano
 
-URL: https://acorbin3.github.io/piano-pals/import-midi-piano-practice/
+URL: https://backflippedstudios.com/piano-pals/import-midi-piano-practice/
 
 Piano Pals lets you add your own songs from MIDI and MusicXML files. Pick a file on your phone, and the app turns its melody into a song your child plays in wait mode, with the same colored notes and stars as the built-in songs. Piano Pals is coming to iPhone and Android and is not released yet.
 
@@ -348,7 +348,7 @@ Imported songs are stored inside the app on that phone. They stay available afte
 
 # A piano note identifier that names the note you just played
 
-URL: https://acorbin3.github.io/piano-pals/piano-note-identifier/
+URL: https://backflippedstudios.com/piano-pals/piano-note-identifier/
 
 Magic Ears is a screen in Piano Pals that listens through the phone's microphone and tells you which note it hears. Play a key on a piano and the note name appears in a colored circle while the matching key lights up on the screen. Piano Pals is coming to iPhone and Android and is not released yet.
 
@@ -383,7 +383,7 @@ It shows the nearest note name and does not show how sharp or flat the pitch is,
 
 # How to find Middle C on a piano or keyboard
 
-URL: https://acorbin3.github.io/piano-pals/guides/how-to-find-middle-c/
+URL: https://backflippedstudios.com/piano-pals/guides/how-to-find-middle-c/
 
 Middle C is the C nearest the middle of the keyboard. Look for the group of two black keys closest to the center. The white key just to the left of that pair is Middle C, and on a full 88-key piano it is the fourth C from the left.
 
@@ -436,7 +436,7 @@ Many beginner books start with the right thumb on Middle C and one finger on eac
 
 # How to read treble clef notes
 
-URL: https://acorbin3.github.io/piano-pals/guides/how-to-read-treble-clef-notes/
+URL: https://backflippedstudios.com/piano-pals/guides/how-to-read-treble-clef-notes/
 
 The treble staff has five lines and four spaces, and each one stands for one white key on the piano. From the bottom up, the lines are E, G, B, D and F, and the spaces are F, A, C and E. Middle C sits on its own short line just below the staff.
 
@@ -484,7 +484,7 @@ Flashcards work well too, on paper or in an app. Piano Pals includes piano note 
 
 # How many keys does a beginner keyboard need?
 
-URL: https://acorbin3.github.io/piano-pals/guides/how-many-keys-beginner-keyboard/
+URL: https://backflippedstudios.com/piano-pals/guides/how-many-keys-beginner-keyboard/
 
 A beginner can start on 61 keys, which is the size most often suggested for a child's first keyboard. A full piano has 88 keys. The extra keys at each end are used in later pieces, so a child who keeps going with lessons will want the full range in time.
 
@@ -534,7 +534,7 @@ Small keyboards are sometimes set an octave higher or lower than a piano, so fin
 
 # How long should a child practice piano each day?
 
-URL: https://acorbin3.github.io/piano-pals/guides/how-long-should-kids-practice-piano/
+URL: https://backflippedstudios.com/piano-pals/guides/how-long-should-kids-practice-piano/
 
 For a young beginner, the usual advice is short sessions on most days: around 5 to 10 minutes for a child of 4 to 6, and 10 to 20 minutes for a child of 7 to 9. These are starting points that teachers and music schools commonly give, and children vary. If your child has a teacher, follow their plan first.
 
@@ -584,7 +584,7 @@ For young children, look for an app that lets them take each note at their own p
 
 # What is wait mode in piano apps?
 
-URL: https://acorbin3.github.io/piano-pals/guides/what-is-wait-mode-piano/
+URL: https://backflippedstudios.com/piano-pals/guides/what-is-wait-mode-piano/
 
 Wait mode is a practice setting in piano apps where the music stops at each note and carries on only when you play the right key. Nothing moves past while you are still looking for the note. It lets a beginner get the notes right first and deal with speed later.
 
@@ -627,7 +627,7 @@ The microphone is the easier setup, and it can be thrown off by a noisy room. Th
 
 # How piano apps hear your piano, and what helps them hear well
 
-URL: https://acorbin3.github.io/piano-pals/guides/how-piano-apps-hear-your-piano/
+URL: https://backflippedstudios.com/piano-pals/guides/how-piano-apps-hear-your-piano/
 
 Piano apps hear a real piano in one of two ways. Some listen through the phone or tablet's microphone and work out the pitch of each note. Others take a USB or Bluetooth connection from a digital keyboard, which tells the app exactly which key was pressed.
 
@@ -679,7 +679,7 @@ An acoustic piano has no such connection, so there you need a piano app that lis
 
 # Easy first piano songs for kids, with letter notes
 
-URL: https://acorbin3.github.io/piano-pals/guides/easy-first-piano-songs/
+URL: https://backflippedstudios.com/piano-pals/guides/easy-first-piano-songs/
 
 Good first piano songs use a few white keys that sit under one hand. Hot Cross Buns needs three notes, Mary Had a Little Lamb needs four, and Ode to Joy and the Jingle Bells chorus fit on five. All of them are old tunes that anyone is free to play and share.
 
@@ -730,7 +730,7 @@ An app can help by showing which key comes next. A wait mode piano app pauses th
 
 # MIDI vs MusicXML: what the files are and where they come from
 
-URL: https://acorbin3.github.io/piano-pals/guides/midi-vs-musicxml-files/
+URL: https://backflippedstudios.com/piano-pals/guides/midi-vs-musicxml-files/
 
 A MIDI file records a performance: which notes are played, when, and how hard. A MusicXML file records the written page, with the notes, clefs, key signatures and other details a notation program needs to draw the score. Neither one contains recorded sound.
 
@@ -780,7 +780,7 @@ With Piano Pals you will be able to import a MIDI or MusicXML file to practice o
 
 # How to play the C major scale and the first three chords
 
-URL: https://acorbin3.github.io/piano-pals/guides/c-major-scale-and-first-chords/
+URL: https://backflippedstudios.com/piano-pals/guides/c-major-scale-and-first-chords/
 
 The C major scale is the eight white keys from one C to the next: C, D, E, F, G, A, B, C. The first three chords most beginners learn are built from those same notes. They are C major (C, E, G), F major (F, A, C) and G major (G, B, D).
 
@@ -834,7 +834,7 @@ Piano Pals has first piano lessons for kids that go through the five-finger scal
 
 # How to help your child practice piano when you don't play
 
-URL: https://acorbin3.github.io/piano-pals/guides/help-child-practice-piano-non-musician/
+URL: https://backflippedstudios.com/piano-pals/guides/help-child-practice-piano-non-musician/
 
 You can help a child practice piano without playing yourself. Your part is to make practice happen at a regular time, sit close by, and help them slow down and repeat the hard bits. A few basics, like where Middle C is, are enough to follow along.
 
